@@ -2,7 +2,7 @@
 name: product-docs
 description: Maintain product and system documentation, authority, traceability, and delivery governance across discovery, definition, delivery, real-use recovery, closure, and operations. Use when defining or revising requirements, PRDs, acceptance criteria, design specifications, architecture, development process, status, test traceability, ownership, or human/Agent responsibilities. Preserve user intent, isolate external advice, map the existing authority chain, research real routes when relevant, keep multi-axis progress and evidence honest, propagate only real consequences, and use risk-based validation.
 metadata:
-  version: "1.0.11"
+  version: "1.0.12"
 ---
 
 # Product Docs
@@ -119,77 +119,33 @@ its professional procedure; this section owns only the routing decision.
 
 ### Verify
 
-Remain responsible for integrating the returned work into the parent outcome.
-Check the result against the relevant acceptance criteria and evidence before
-reporting completion. A completed subtask, passing local check, or specialist
-return does not by itself prove the whole user outcome. Return a concrete gap to
-the responsible route when repair is needed; use `Closure` for status claims
-and `Editing` for the scope and strength of the verification.
+Confirm the returned work addresses its delegated scope and integrate it into
+the parent task. Return concrete gaps to the responsible route when useful.
+Whole-outcome status belongs to `Closure`; verification depth belongs to
+`Editing`.
 
 ## Closure
 
-Separate these claims:
+Report the highest state actually reached, the evidence for it, and the remaining
+gap. Distinguish research, implementation, verification, a proven real path,
+user-visible outcome, and user acceptance when those distinctions affect the
+claim. A file, interface, or passing test alone does not prove the user outcome.
 
-```text
-intent documented
-option or route researched
-engineering scaffold present
-mechanism tested with fixtures
-engineering boundary or gate passed
-real authorized path proven
-user-visible outcome achieved
-accepted and operationally closed
-```
+Keep engineering verification separate from user acceptance; the user owns
+final acceptance. For multi-item work, summarize partial and failed outcomes
+when they affect the user's decision.
 
-Do not collapse independent dimensions such as authorization, input
-completeness, registration/readiness, processing, availability, and acceptance
-into one `complete` flag. Report the dimensions that matter for the user's
-decision.
-
-For repeated or per-item work, preserve explicit `success`, `partial`,
-`skipped`, `blocked`, `retryable failed`, `non-retryable failed`, `changed`,
-`unchanged`, `inaccessible`, and `removed` outcomes when applicable. Retry only
-the affected object, preserve successful work, and make unchanged recollection
-idempotent: it must not create a false revision, asset, or fact.
-
-Compilation, file counts, interfaces, or fixture tests cannot by themselves
-prove a product workflow or phase complete. Report first what the user can now
-do, what evidence supports that claim, what remains, and whether the user has
-accepted the result.
-
-At terminal, preserve durable results and unresolved obligations, then mark the
-work complete or remove a successful temporary anchor that has no remaining
-evidence value. Do not delete unique user wording or completion/recovery evidence.
-See [the lifecycle reference](references/intent-plan-lifecycle.md) for capture,
-recovery, and cleanup details.
+Keep durable outcomes and unresolved obligations in their proper authorities.
+Use [the lifecycle reference](references/intent-plan-lifecycle.md) for recovery
+and temporary-anchor cleanup.
 
 ## Editing
 
-Before shared edits, reread current content and ownership. Keep changes minimal;
-stop on overlap or unclear execution identity, including forked IDs.
+Update the highest relevant authority first, then propagate only consequences
+that change downstream meaning. Preserve unrelated ownership, wording, and
+history. Before shared edits, check current content and ownership; reconcile
+overlap instead of overwriting another writer's work.
 
-- **Classify:** Identify whether the request changes intent, behavior,
-  acceptance, design, architecture, status, or verification.
-- **Update:** Change the highest affected authority first.
-- **Preserve:** Keep direct wording only where it governs the result.
-- **Inspect:** Review downstream roles and update only changed meaning,
-  contracts, status, or evidence.
-- **Record:** Note important roles reviewed but left unchanged.
-- **Validate:** Match checks to authority, blast radius, reversibility, and
-  evidence risk. Verify live claims against the real system; run broader gates
-  before merge, release, or acceptance.
-
-Report in this order:
-
-```text
-user goal and whether it changed
--> current actual progress
--> evidence, status dimensions, and remaining acceptance gap
--> stable architecture direction and boundary impact
--> changed authorities and important reviewed-but-unchanged roles
--> unresolved decisions and next action
-```
-
-Keep the work proportional. A delivery update does not automatically rewrite
-requirements or architecture, and a local implementation change does not
-automatically change product acceptance.
+Validate the changed artifact and any live claim at a level proportionate to
+risk and impact. Report what changed, what was checked, and any material gap;
+do not rewrite requirements or architecture for a delivery-only update.
