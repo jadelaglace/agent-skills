@@ -2,7 +2,7 @@
 name: product-docs
 description: Maintain product and system documentation, authority, traceability, and delivery governance across discovery, definition, delivery, real-use recovery, closure, and operations. Use when defining or revising requirements, PRDs, acceptance criteria, design specifications, architecture, development process, status, test traceability, ownership, or human/Agent responsibilities. Preserve user intent, isolate external advice, map the existing authority chain, research real routes when relevant, keep multi-axis progress and evidence honest, propagate only real consequences, and use risk-based validation.
 metadata:
-  version: "1.0.8"
+  version: "1.0.10"
 ---
 
 # Product Docs
@@ -76,144 +76,32 @@ actual evidence level and limitations.
 
 ## Authority
 
-### Decisions
+### Source
 
-Unless the user specifies another model, the user owns requirements, priorities,
-success criteria, product-scope completion, final acceptance, value tradeoffs,
-and irreversible choices with material product, security, legal, financial, or
-data-authority consequences.
+Use the repository's existing authority map and read only sources needed for
+this decision. Keep direct user intent, current interpretation, adopted choices,
+and external advice distinct. The latest explicit user direction overrides an
+older conflicting decision. Keep one current authority per fact. For a new or
+empty repository, use `references/greenfield-init.md`.
 
-### Mode
+### Ask
 
-Before assessing, reporting, or editing:
+The user owns goals, priorities, success criteria, final acceptance, value
+tradeoffs, and materially irreversible decisions. Ask early when ambiguity is
+substantial enough to change the outcome, scope, or decision owner. First infer
+from the user's request, relevant context, and current project state. Make
+reasonable choices for routine, reversible details without interrupting. If a
+material ambiguity remains, ask before dependent work begins; do not guess
+through it or wait until substantial work is done. Continue safe, independent
+work while awaiting the answer.
 
-- **Discover:** Read local instructions and find the repository's authority
-  index or equivalent. Do not assume filenames or one file per role.
-- **Locate:** Find current-work and evidence entry points when recovery is
-  needed. Add navigation only when documentation setup requires it.
-- **Identify:** Select the lifecycle mode: discovery, definition, delivery,
-  real-use/recovery, closure, or operations.
-- **Classify:** Name the highest affected role: intent/requirements, product
-  behavior, plan/progress, acceptance/evidence, architecture, design, or
-  verification.
-- **Assign:** Distinguish user decisions from routine Agent work.
-- **Read:** Start with the highest affected authority before its
-  downstream interpretations.
-- **Minimize:** Use the smallest source set that can answer the request; expand
-  only when a real semantic dependency appears.
+### Propagate
 
-Use this routing guide:
-
-| Task | Start with | Expand only when needed |
-| --- | --- | --- |
-| Change intent or requirements | Latest direct wording and current requirements | Product behavior and acceptance |
-| Update plan or progress | Primary live status and relevant acceptance | Verification or real-use evidence |
-| Judge completion | Acceptance criteria and completion evidence | Requirements and verification cases |
-| Research an external route | Decision question and affected requirement | Evidence anchor |
-| Change architecture direction | Requirements, acceptance, and current architecture | Evidence anchor or implementation when relevant |
-| Repair local wording | Target section and its direct authority | Downstream roles only if meaning changed |
-| Create or reorganize documents | Authority index and neighboring roles | Full chain only when boundaries change |
-
-Lifecycle mode changes delivery emphasis, not product truth. A mature product in
-closure or recovery should not be pushed back into broad architecture discovery
-because a local implementation choice is imperfect.
-
-When sources conflict, use this order unless the repository defines a stricter
-one:
-
-```text
-latest direct user instruction
--> current product authority
--> explicitly adopted decision
--> external reference
--> implementation convenience
-```
-
-For an empty or newly initialized repository, read
-`references/greenfield-init.md` and choose the smallest authority chain before
-generating documents. Keep this route conditional; an established repository
-keeps its existing chain.
-
-### Intent
-
-Keep these categories visibly distinct:
-
-```text
-direct user wording and value judgment
-current interpreted requirements
-external research, advisor, or AI suggestion
-implementation candidate
-explicitly adopted decision
-```
-
-- Treat the latest direct user instruction as higher authority than older
-  requirements. Preserve genuinely open choices as open.
-- Keep requirements readable and current. Do not turn them into a transcript,
-  sprint plan, architecture inventory, or technology argument.
-- Preserve concrete priorities, examples, corrections, and unresolved tension
-  when removing them would narrow what the user wants.
-- If raw wording is retained, select exact attributable excerpts that preserve
-  decisions, values, examples, or corrections. Raw evidence detects drift; it
-  is not a second current requirements authority.
-- Do not silently rewrite, translate, or attribute an Agent or AI summary to
-  the user. Keep enough date and source context to distinguish direct wording,
-  external material, and later interpretation.
-- Keep external material labeled until the user or an authorized decision
-  process adopts it. An external language, framework, model, or workflow
-  recommendation is not a product decision by proximity.
-
-Read `references/intent-preservation.md` before accepting a new or substantially
-rewritten requirements authority.
-
-### Chain
-
-Map existing files to roles rather than forcing a numbered template. A common
-direction is:
-
-```text
-requirements / intent
-  -> product behavior or PRD
-  -> observable acceptance
-  -> interface design when applicable
-  -> architecture and ownership
-  -> delivery process and live status
-  -> verification cases and evidence
-  -> implementation
-```
-
-For each authority, make its purpose, exclusions, upstream basis, downstream
-consumers, and update trigger discoverable through an index, opening, headings,
-or links.
-
-- Give each fact one primary authority. Reference or interpret it elsewhere;
-  do not maintain competing editable copies.
-- Keep one primary source for live plan and progress.
-- Keep reusable operating behavior in product authority and concrete execution
-  facts in live status or evidence. A preview/dry-run, pilot mode,
-  template/profile, or complete processing of an authorized scope can be
-  repeatable product behavior; a particular run, denominator, batch, accepted
-  instance, or completion claim is not.
-- Local instructions and working notes provide operational context unless the
-  repository explicitly makes them product authority.
-- Put current truth and the reader's next decision before history and detailed
-  evidence. Move useful history to a supplement when it obscures the decision
-  path.
-- Split when authority, primary reader, update cadence, reusable contract, or
-  historical evidence creates a durable independent boundary.
-- Keep material together when it shares authority, reader, and cadence and must
-  be read continuously. Do not split merely because a file is long.
-- Keep candidate plans and adopted decisions visibly different. A candidate
-  supplement cannot silently become current architecture or requirements.
-- Do not let a specialized pilot narrow the general product or Skill authority
-  to one dataset, source, customer, course, or other trial instance.
-- Do not create a document, layer, identifier, trace matrix, service, or formal
-  handoff that cannot prevent meaningful drift or support a real decision.
-- Create a design specification only when a user-visible or interactive
-  interface exists; do not invent UI scope to fill a template.
-
-Read `references/document-chain.md` before creating, renaming, renumbering,
-moving, splitting, combining, or substantially reorganizing authority
-documents, and before repairing their navigation.
+Update the authority whose meaning changed and only downstream records affected
+by that change. Keep current truth, reusable behavior, live progress, and
+historical evidence in their existing roles. Read `intent-preservation.md` when
+substantially changing requirements; read `document-chain.md` when creating,
+moving, splitting, combining, or renaming authorities.
 
 ## Orchestration
 

@@ -24,7 +24,7 @@ See the [skill lineage, design style, versions and distribution index](SKILLS-IN
 for the maintained registry of mainlines, strict variants, private corpus, and
 observed installation state. This is not an activation or installation switch.
 
-- `product-docs` (`1.0.8`): maintain intent, evidence, authority, delivery, and closure through a MECE workflow with word-based section IDs.
+- `product-docs` (`1.0.10`): maintain intent, evidence, authority, delivery, and closure through a MECE workflow with word-based section IDs and early, material-only clarification.
 - `handoff-context` (`1.0.3`): create concise, evidence-backed, tool-neutral handoffs with an optional outline, minimal shared-write protection, and no replay of terminal work.
 - `architecture` (`1.1.1`): define technical contracts and verify functional-unit and integration evidence.
 - `code-quality` (`1.1.1`): implement and review code against adopted contracts, tests, and quality gates.
