@@ -111,13 +111,12 @@ file with two competing authorities can still be wrong.
 
 ## Impact-Based Propagation
 
-1. Start at the highest role whose meaning changed.
-2. Inspect only downstream roles that could be affected.
-3. Update a document only when its semantics, contract, status, or evidence
-   changed.
-4. Record important reviewed-but-unchanged roles in the delivery report.
-5. Never manufacture edits solely to demonstrate that the whole chain was
-   visited.
+- **Start:** Begin at the highest role whose meaning changed.
+- **Inspect:** Review only downstream roles that could be affected.
+- **Update:** Change a document only when its semantics, contract, status, or
+  evidence changed.
+- **Record:** Note important reviewed-but-unchanged roles in the delivery report.
+- **Avoid:** Do not manufacture edits just to show the whole chain was visited.
 
 ## Raw Intent Evidence
 
@@ -170,10 +169,9 @@ scheme; do not impose a universal numeric or alphabetic pattern.
 
 When renaming or moving authority documents:
 
-1. Update the authority index, registry, and real links.
-2. Search for stale paths and ambiguous competing authority markers.
-3. Validate navigation from the reader's entry points, not only from the
-   renamed file.
-4. Preserve historical filenames and terms inside exact quotations or other
-   raw evidence. Explain an old name through current navigation or annotation
-   instead of rewriting the quote.
+- **Update:** Fix the authority index, registry, and real links.
+- **Search:** Find stale paths and ambiguous competing authority markers.
+- **Validate:** Check navigation from reader entry points, not only from the
+  renamed file.
+- **Preserve:** Keep historical names in exact quotations or raw evidence;
+  explain obsolete names through current navigation instead of rewriting them.

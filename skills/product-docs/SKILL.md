@@ -2,7 +2,7 @@
 name: product-docs
 description: Maintain product and system documentation, authority, traceability, and delivery governance across discovery, definition, delivery, real-use recovery, closure, and operations. Use when defining or revising requirements, PRDs, acceptance criteria, design specifications, architecture, development process, status, test traceability, ownership, or human/Agent responsibilities. Preserve user intent, isolate external advice, map the existing authority chain, research real routes when relevant, keep multi-axis progress and evidence honest, propagate only real consequences, and use risk-based validation.
 metadata:
-  version: "1.0.5"
+  version: "1.0.12"
 ---
 
 # Product Docs
@@ -23,7 +23,7 @@ direct user intent and current requirements
 Do not let downstream technical detail displace the user's purpose, current
 position, or definition of success.
 
-## Persist New Governing Input First
+## Capture
 
 When new user input changes, corrects, questions, or governs ongoing work,
 persist it before searching backward, analyzing, editing implementation, or
@@ -43,287 +43,25 @@ wrong authority:
   an applicable shared Skill or process authority when the user requests reuse.
 - Put run facts and concrete completion state only in live status or evidence.
 
-For an empty or newly initialized repository, use the optional
-`references/greenfield-init.md` route to choose the smallest authority chain
-before generating documents. Keep this route conditional; an established
-repository keeps its existing chain.
+Keep current work and its next authorized action in the existing progress record;
+capture new user input there before acting on it. On context loss or resume,
+follow the [single recovery rule](references/intent-plan-lifecycle.md#resume-work).
 
-After any necessary recovery check, make this capture the first completed task
-action, not a promise to document later. Keep the current work, next step,
-protected boundary, and key evidence recoverable in the existing progress record.
-Persist route-changing conclusions before long work or handoff, not every tool call.
+## Evidence
 
-On context loss or resume, reconcile the latest unfinished user request with
-existing progress and completion evidence. Do not replay a completed instruction;
-if only the documentation lags a proven result, do only the missing writeback.
-Handle clear ordinary failures locally; inspect ambiguous real state before retry.
-No named task object, runtime Goal, API, or new coordination protocol is required.
-Shared writes reread current content and existing ownership first; keep changes
-minimal, and stop on overlap or unclear execution identity, including forked IDs.
+When a product or architecture decision depends on current external facts or
+existing routes, use the current research capability—Babata Research when
+available—to answer a specific decision question before designing. Product Docs
+owns the question, its relevance, and the resulting decision; the research
+capability owns search, source reading, and evidence with limitations. If it is
+unavailable, use the host's native research tools and report the gap. Do not
+duplicate search procedures here.
 
-At terminal, preserve durable results and unresolved obligations, then mark the
-work complete or remove a successful temporary anchor that has no remaining
-evidence value. Do not delete unique user wording or completion/recovery evidence.
-Held work does not resume automatically. See
-[the lifecycle reference](references/intent-plan-lifecycle.md) when designing
-capture, shared-writing, recovery, or cleanup behavior; it owns those details.
+Read `references/governance-rules.md` when a decision affects data ownership or
+writers, route availability, provenance or recovery, security, system
+boundaries, or the route's evidence maturity. It owns those durable constraints.
 
-Read references/greenfield-init.md before initializing an empty repository or
-choosing an initial authority chain.
-
-## Establish Authority And Mode
-
-Before assessing, reporting, or editing:
-
-1. Read local instructions and discover the repository's authority index or
-   equivalent documents. Do not assume filenames, numbering, or one file per
-   role.
-2. Locate the existing current-work and evidence entry points when recovery is
-   needed. Add a short navigation link only if the task includes documentation
-   setup and the current authority would otherwise be hard to find; do not
-   create a required API/order hook or duplicate its policy.
-3. Identify the lifecycle mode: discovery, definition, delivery,
-   real-use/recovery, closure, or operations.
-4. Classify the request by its highest affected role: intent/requirements,
-   product behavior, plan/progress, acceptance/evidence, architecture, design,
-   or verification.
-5. Identify which decisions belong to the user and which routine work belongs
-   to Agents.
-6. Read the highest affected authority before its downstream interpretations.
-7. Start with the smallest source set that can answer the request. Expand only
-   when a real semantic dependency appears.
-
-Use this routing guide:
-
-| Task | Start with | Expand only when needed |
-| --- | --- | --- |
-| Change intent or requirements | Latest direct wording and current requirements | Product behavior and acceptance |
-| Update plan or progress | Primary live status and relevant acceptance | Verification or real-use evidence |
-| Judge completion | Acceptance criteria and completion evidence | Requirements and verification cases |
-| Research an external route | Requirements, acceptance, and route authority | Official source, tool evidence, fallback |
-| Change architecture direction | Requirements, acceptance, and current architecture | Governance, research, and implementation |
-| Repair local wording | Target section and its direct authority | Downstream roles only if meaning changed |
-| Create or reorganize documents | Authority index and neighboring roles | Full chain only when boundaries change |
-
-Lifecycle mode changes delivery emphasis, not product truth. A mature product in
-closure or recovery should not be pushed back into broad architecture discovery
-because a local implementation choice is imperfect.
-
-When sources conflict, use this order unless the repository defines a stricter
-one:
-
-```text
-latest direct user instruction
--> current product authority
--> explicitly adopted decision
--> external reference
--> implementation convenience
-```
-
-## Connect Specialist Quality Work Conditionally
-
-Keep product goals, observable acceptance, authority, and evidence traceability
-here. When the affected scope needs specialist work, check for an available,
-applicable Skill before routing:
-
-- [architecture](../architecture/SKILL.md): architecture, technical choices, interfaces,
-  non-functional targets, test strategy, and architecture review.
-- [code-quality](../code-quality/SKILL.md): function and data contracts, naming, context lifecycles,
-  error/resource handling, unit tests, static checks, and code review.
-- [design-standards](../design-standards/SKILL.md) (设计规范): moodboards, adopted design principles,
-  standards libraries, templates, visual self-checks, and refinement.
-
-Locate and read the selected specialist's actual `SKILL.md` before using it;
-the links above resolve this installation. In another environment, discover by
-name instead of assuming these paths. Skill availability alone does not prove
-its gates passed. Report missing specialists or material verification gaps and
-use available methods within scope; do not invent invocation or passage.
-
-Pass only relevant goals, acceptance, existing constraints, and change scope.
-Each participating layer owns a delivery loop: issue its constraints and
-acceptance criteria, receive downstream results, verify its own claims, and
-return conclusions, evidence, and gaps upstream. Architecture closes functional
-unit and integration acceptance; design, when applicable, closes visual
-acceptance on actual outputs; code closes implementation, review, testing, and
-repair against received contracts. Product receives these results and verifies
-the whole user outcome, preserving the user's final acceptance authority.
-Routing alone or a downstream pass does not close the upstream loop. Return
-gaps to the responsible layer for repair and verification; do not equate code
-tests, functional acceptance, visual acceptance, and whole-product delivery.
-Specialists may be invoked directly with necessary upstream context.
-Do not force every task through every specialist or duplicate their detailed
-rules here. Read [the specialization plan](references/quality-specialization-plan.md)
-only when planning or implementing these extensions; it is not an execution
-contract or permission to start unrelated work. The installed specialist Skills
-own their professional procedures; this entry owns product routing and return.
-
-## Protect User Intent And External Boundaries
-
-Keep these categories visibly distinct:
-
-```text
-direct user wording and value judgment
-current interpreted requirements
-external research, advisor, or AI suggestion
-implementation candidate
-explicitly adopted decision
-```
-
-- Treat the latest direct user instruction as higher authority than older
-  requirements. Preserve genuinely open choices as open.
-- Keep requirements readable and current. Do not turn them into a transcript,
-  sprint plan, architecture inventory, or technology argument.
-- Preserve concrete priorities, examples, corrections, and unresolved tension
-  when removing them would narrow what the user wants.
-- If raw wording is retained, select exact attributable excerpts that preserve
-  decisions, values, examples, or corrections. Raw evidence detects drift; it
-  is not a second current requirements authority.
-- Do not silently rewrite, translate, or attribute an Agent or AI summary to
-  the user. Keep enough date and source context to distinguish direct wording,
-  external material, and later interpretation.
-- Keep external material labeled until the user or an authorized decision
-  process adopts it. An external language, framework, model, or workflow
-  recommendation is not a product decision by proximity.
-
-Read `references/intent-preservation.md` before accepting a new or substantially
-rewritten requirements authority.
-
-## Map And Shape The Document Chain
-
-Map existing files to roles rather than forcing a numbered template. A common
-direction is:
-
-```text
-requirements / intent
-  -> product behavior or PRD
-  -> observable acceptance
-  -> interface design when applicable
-  -> architecture and ownership
-  -> delivery process and live status
-  -> verification cases and evidence
-  -> implementation
-```
-
-For each authority, make its purpose, exclusions, upstream basis, downstream
-consumers, and update trigger discoverable through an index, opening, headings,
-or links.
-
-- Give each fact one primary authority. Reference or interpret it elsewhere;
-  do not maintain competing editable copies.
-- Keep one primary source for live plan and progress.
-- Keep reusable operating behavior in product authority and concrete execution
-  facts in live status or evidence. A preview/dry-run, pilot mode,
-  template/profile, or complete processing of an authorized scope can be
-  repeatable product behavior; a particular run, denominator, batch, accepted
-  instance, or completion claim is not.
-- Local instructions and working notes provide operational context unless the
-  repository explicitly makes them product authority.
-- Put current truth and the reader's next decision before history and detailed
-  evidence. Move useful history to a supplement when it obscures the decision
-  path.
-- Split when authority, primary reader, update cadence, reusable contract, or
-  historical evidence creates a durable independent boundary.
-- Keep material together when it shares authority, reader, and cadence and must
-  be read continuously. Do not split merely because a file is long.
-- Keep candidate plans and adopted decisions visibly different. A candidate
-  supplement cannot silently become current architecture or requirements.
-- Do not let a specialized pilot narrow the general product or Skill authority
-  to one dataset, source, customer, course, or other trial instance.
-- Do not create a document, layer, identifier, trace matrix, service, or formal
-  handoff that cannot prevent meaningful drift or support a real decision.
-- Create a design specification only when a user-visible or interactive
-  interface exists; do not invent UI scope to fill a template.
-
-Read `references/document-chain.md` before creating, renaming, renumbering,
-moving, splitting, combining, or substantially reorganizing authority
-documents, and before repairing their navigation.
-
-## Divide Human And Agent Responsibility
-
-Unless the user specifies another model, keep human authority over:
-
-- requirements and priority;
-- success criteria, decisions about whether observed progress is sufficient,
-  product-scope completion, and final acceptance;
-- value judgments and scope tradeoffs;
-- irreversible choices with material product, security, legal, financial, or
-  data-authority consequences.
-
-Agents should own the routine delivery burden:
-
-- measure, maintain, and report evidence-backed live status and observed
-  progress without promoting them to product completion or acceptance;
-- research and compare implementation options and existing routes;
-- make reversible technical choices within established boundaries;
-- implement, review, test, and gather evidence;
-- report progress and gaps in the user's outcome language.
-
-Once the user has given a clear authorized scope, let the Agent navigate,
-collect, retry, and converge without asking for routine per-item confirmation.
-Pause and escalate for permission or semantic judgment, an ambiguous
-requirement, an irreversible boundary, a material security/data-authority risk,
-or a blocked acceptance decision. Routine architecture review is not a permanent
-human gate.
-
-## Run Coherent Rounds, Then Converge
-
-Use an execution round when repeated or multi-stage delivery would otherwise be
-fragmented by per-item checks. Keep narrow, reversible work proportional; do not
-add round machinery when one edit and one relevant check already reach the real
-terminal.
-
-Before a round, freeze:
-
-- the authorized scope or denominator and input identity;
-- the intended terminal, stage sequence, and acceptance matrix;
-- the implementation and configuration identity used by the round;
-- the small set of risks that invalidate the round immediately.
-
-During the round, treat checkpoints as observations, not automatic repair gates.
-Record non-invalidating defects and continue all independent work to explicit
-terminal states. Fail fast only when continuing risks data loss or irrecoverable
-change, crosses authority or authorization, creates a material security issue,
-detects frozen-input drift, or makes downstream evidence untrustworthy. A
-fail-closed item, package, or branch does not stop unrelated work unless the
-failure is shared and invalidating.
-
-At the declared terminal:
-
-1. Evaluate the whole acceptance matrix once and record every stage and item as
-   succeeded, failed, skipped, blocked, or another explicit terminal state.
-2. Produce one defect ledger and preserve the actual terminal, evidence, and
-   gaps without promoting the round to completion.
-3. Cluster defects by root cause, owner, and blast radius; form a bounded repair
-   set instead of patching each symptom as it appears.
-4. Use targeted checks during repair for fast feedback. These checks prove the
-   repair, not the batch, phase, release, or user outcome.
-5. After implementation, configuration, input, or acceptance changes, start a
-   new round from clean staging and run to the same terminal. Resume an existing
-   round only when its frozen state is unchanged.
-6. Run broader gates before merge, release, closure, or acceptance at a cadence
-   appropriate to blast radius and feedback cost.
-
-Keep checkpoint, repair-test, terminal-gate, and user-acceptance evidence
-distinct. Do not hard-code a universal check count. Increase observation
-frequency when data corruption, security, authority, or shared-contract risk
-rises; decrease it for repetitive, reversible work protected by cheap checks.
-A status claim must cite the terminal evidence threshold that permits it; update
-the claim and supporting evidence together or link them explicitly. Do not
-promote status merely because code, files, interfaces, fixtures, or targeted
-tests exist.
-
-## Research Existing Routes When Relevant
-
-When the outcome depends on importing data, integrating providers, or minimizing
-custom development, research proven existing routes before designing adapters,
-protocols, or handoff formats. Compare official APIs and exports, maintained
-tools, attainable content and metadata, authentication, re-collection behavior,
-automation suitability, limitations, and fallback.
-
-Read `references/governance-rules.md` before creating or revising a route
-registry, classifying route evidence, or judging runtime availability.
-
-Use this preference:
+Prefer this implementation order:
 
 ```text
 proven existing capability
@@ -332,101 +70,82 @@ proven existing capability
 -> manual fallback when normal routes are unavailable
 ```
 
-Record route evidence and its limitations. Search results, repository names,
-placeholder files, fixture envelopes, locator-only records, and plausible tool
-names are not real-path evidence. Keep fallback, unavailable, and disabled
-capabilities visibly distinct from the normal route. Do not turn the easiest
-fixture or fallback into the claimed product workflow. Probe the selected route
-when access and safety permit.
+Verify the selected route when access permits. Search results, repository names,
+fixtures, and fallback success do not prove the normal route works; preserve the
+actual evidence level and limitations.
 
-## Keep Completion And State Honest
+## Authority
 
-Separate these claims:
+### Source
 
-```text
-intent documented
-option or route researched
-engineering scaffold present
-mechanism tested with fixtures
-engineering boundary or gate passed
-real authorized path proven
-user-visible outcome achieved
-accepted and operationally closed
-```
+Use the repository's existing authority map and read only sources needed for
+this decision. Keep direct user intent, current interpretation, adopted choices,
+and external advice distinct. The latest explicit user direction overrides an
+older conflicting decision. Keep one current authority per fact. For a new or
+empty repository, use `references/greenfield-init.md`.
 
-Do not collapse independent dimensions such as authorization, input
-completeness, registration/readiness, processing, availability, and acceptance
-into one `complete` flag. Report the dimensions that matter for the user's
-decision.
+### Ask
 
-For repeated or per-item work, preserve explicit `success`, `partial`,
-`skipped`, `blocked`, `retryable failed`, `non-retryable failed`, `changed`,
-`unchanged`, `inaccessible`, and `removed` outcomes when applicable. Retry only
-the affected object, preserve successful work, and make unchanged recollection
-idempotent: it must not create a false revision, asset, or fact.
+The user owns goals, priorities, success criteria, final acceptance, value
+tradeoffs, and materially irreversible decisions. Ask early when ambiguity is
+substantial enough to change the outcome, scope, or decision owner. First infer
+from the user's request, relevant context, and current project state. Make
+reasonable choices for routine, reversible details without interrupting. If a
+material ambiguity remains, ask before dependent work begins; do not guess
+through it or wait until substantial work is done. Continue safe, independent
+work while awaiting the answer.
 
-Compilation, file counts, interfaces, or fixture tests cannot by themselves
-prove a product workflow or phase complete. Report first what the user can now
-do, what evidence supports that claim, what remains, and whether the user has
-accepted the result.
+### Propagate
 
-Read `references/governance-rules.md` before a closure audit or an
-evidence-based claim that a scope is complete.
+Update the authority whose meaning changed and only downstream records affected
+by that change. Keep current truth, reusable behavior, live progress, and
+historical evidence in their existing roles. Read `intent-preservation.md` when
+substantially changing requirements; read `document-chain.md` when creating,
+moving, splitting, combining, or renaming authorities.
 
-## Apply Architecture And Data Governance Conditionally
+## Orchestration
 
-When ownership, storage, provenance, recovery, security, repository/service
-topology, or an acceptance-enabling contract is in scope, read
-`references/governance-rules.md`.
+### Route
 
-Architecture should explain stable information flow, ownership, permitted
-writers, irreversible transformations, recovery boundaries, and contracts
-required for acceptance. Preserve an established architecture unless evidence
-shows that it blocks acceptance, violates an authority boundary, creates material
-security or recovery risk, or no longer matches a real lifecycle boundary.
+Default to completing the task directly. Delegate only when a specialist Skill
+or genuinely independent parallel work is likely to improve the result. Do not
+route merely because a Skill exists, and do not force every task through a
+multi-agent workflow.
 
-For meaningful data classes, identify one authority and its permitted writers.
-Keep raw/source evidence, canonical records, processed derivatives, published
-outputs, runtime state, and credentials distinct. Preserve source identity,
-integrity, processing identity/status, dependencies, and output integrity when
-traceability matters. Derived data, indexes, views, and outputs must be
-deletable/rebuildable without changing the authoritative source. Quarantine or
-clearly mark incomplete, failed, restricted, or provenance-free results.
+When delegation is useful, discover and read the selected specialist's actual
+`SKILL.md` in the current environment. Pass only the relevant goal, constraints,
+acceptance criteria, existing context, and change scope. The specialist owns
+its professional procedure; this section owns only the routing decision.
 
-Create a repository, service, protocol, module boundary, or formal handoff only
-when a real lifecycle, deployment, access, ownership, release, scale, security,
-or consumer boundary requires it. Keep volatile behavior replaceable behind
-narrow contracts and harden it after real use stabilizes the behavior and the
-added safety or performance benefit is demonstrated. Language, framework,
-library, algorithm, and file layout are implementation choices unless they
-materially affect those durable boundaries.
+### Verify
 
-## Change Documents Deliberately And Report Clearly
+Confirm the returned work addresses its delegated scope and integrate it into
+the parent task. Return concrete gaps to the responsible route when useful.
+Whole-outcome status belongs to `Closure`; verification depth belongs to
+`Editing`.
 
-1. Classify the request as intent, behavior, acceptance, design,
-   architecture, delivery/status, or verification work.
-2. Update the highest affected authority role first.
-3. Preserve selected direct wording only when it materially governs the result.
-4. Inspect downstream roles that could be affected; update only changed
-   semantics, contracts, status, or evidence.
-5. Record important reviewed-but-unchanged roles instead of manufacturing edits.
-6. Validate in proportion to authority, blast radius, reversibility, and
-   evidence risk. For live or runtime claims, reconcile documentation against
-   the real command, API, registry, or system of record. A checker proves only
-   the rules it actually covers. Run broader gates before merge, release, or
-   acceptance.
+## Closure
 
-Report in this order:
+Report the highest state actually reached, the evidence for it, and the remaining
+gap. Distinguish research, implementation, verification, a proven real path,
+user-visible outcome, and user acceptance when those distinctions affect the
+claim. A file, interface, or passing test alone does not prove the user outcome.
 
-```text
-user goal and whether it changed
--> current actual progress
--> evidence, status dimensions, and remaining acceptance gap
--> stable architecture direction and boundary impact
--> changed authorities and important reviewed-but-unchanged roles
--> unresolved decisions and next action
-```
+Keep engineering verification separate from user acceptance; the user owns
+final acceptance. For multi-item work, summarize partial and failed outcomes
+when they affect the user's decision.
 
-Keep the work proportional. A delivery update does not automatically rewrite
-requirements or architecture, and a local implementation change does not
-automatically change product acceptance.
+Keep durable outcomes and unresolved obligations in their proper authorities.
+Use [the lifecycle reference](references/intent-plan-lifecycle.md) for recovery
+and temporary-anchor cleanup.
+
+## Editing
+
+Update the highest relevant authority first, then propagate only consequences
+that change downstream meaning. Preserve unrelated ownership, wording, and
+history. Before shared edits, check current content and ownership; reconcile
+overlap instead of overwriting another writer's work.
+
+Validate the changed artifact and any live claim at a level proportionate to
+risk and impact. Report what changed, what was checked, and any material gap;
+do not rewrite requirements or architecture for a delivery-only update.
