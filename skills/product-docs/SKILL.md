@@ -2,7 +2,7 @@
 name: product-docs
 description: Maintain product and system documentation, authority, traceability, and delivery governance across discovery, definition, delivery, real-use recovery, closure, and operations. Use when defining or revising requirements, PRDs, acceptance criteria, design specifications, architecture, development process, status, test traceability, ownership, or human/Agent responsibilities. Preserve user intent, isolate external advice, map the existing authority chain, research real routes when relevant, keep multi-axis progress and evidence honest, propagate only real consequences, and use risk-based validation.
 metadata:
-  version: "1.0.10"
+  version: "1.0.11"
 ---
 
 # Product Docs
@@ -105,107 +105,26 @@ moving, splitting, combining, or renaming authorities.
 
 ## Orchestration
 
-### Specialists
+### Route
 
-Keep product goals, observable acceptance, authority, and evidence traceability
-here. When the affected scope needs specialist work, check for an available,
-applicable Skill before routing:
+Default to completing the task directly. Delegate only when a specialist Skill
+or genuinely independent parallel work is likely to improve the result. Do not
+route merely because a Skill exists, and do not force every task through a
+multi-agent workflow.
 
-- [architecture](../architecture/SKILL.md): architecture, technical choices, interfaces,
-  non-functional targets, test strategy, and architecture review.
-- [code-quality](../code-quality/SKILL.md): function and data contracts, naming, context lifecycles,
-  error/resource handling, unit tests, static checks, and code review.
-- [design-standards](../design-standards/SKILL.md) (设计规范): moodboards, adopted design principles,
-  standards libraries, templates, visual self-checks, and refinement.
+When delegation is useful, discover and read the selected specialist's actual
+`SKILL.md` in the current environment. Pass only the relevant goal, constraints,
+acceptance criteria, existing context, and change scope. The specialist owns
+its professional procedure; this section owns only the routing decision.
 
-Locate and read the selected specialist's actual `SKILL.md` before using it;
-the links above resolve this installation. In another environment, discover by
-name instead of assuming these paths. Skill availability alone does not prove
-its gates passed. Report missing specialists or material verification gaps and
-use available methods within scope; do not invent invocation or passage.
+### Verify
 
-Pass only relevant goals, acceptance, existing constraints, and change scope.
-Each participating layer owns a delivery loop: issue its constraints and
-acceptance criteria, receive downstream results, verify its own claims, and
-return conclusions, evidence, and gaps upstream. Architecture closes functional
-unit and integration acceptance; design, when applicable, closes visual
-acceptance on actual outputs; code closes implementation, review, testing, and
-repair against received contracts. Product receives these results and verifies
-the whole user outcome, preserving the user's final acceptance authority.
-Routing alone or a downstream pass does not close the upstream loop. Return
-gaps to the responsible layer for repair and verification; do not equate code
-tests, functional acceptance, visual acceptance, and whole-product delivery.
-Specialists may be invoked directly with necessary upstream context.
-Do not force every task through every specialist or duplicate their detailed
-rules here. Read [the specialization plan](references/quality-specialization-plan.md)
-only when planning or implementing these extensions; it is not an execution
-contract or permission to start unrelated work. The installed specialist Skills
-own their professional procedures; this entry owns product routing and return.
-
-### Responsibilities
-
-Agents should own the routine delivery burden:
-
-- measure, maintain, and report evidence-backed live status and observed
-  progress without promoting them to product completion or acceptance;
-- compare implementation options using evidence from the Evidence section;
-- make reversible technical choices within established boundaries;
-- implement, review, test, and gather evidence;
-- report progress and gaps in the user's outcome language.
-
-Once the user has given a clear authorized scope, let the Agent navigate,
-collect, retry, and converge without asking for routine per-item confirmation.
-Pause and escalate for permission or semantic judgment, an ambiguous
-requirement, an irreversible boundary, a material security/data-authority risk,
-or a blocked acceptance decision. Routine architecture review is not a permanent
-human gate.
-
-### Rounds
-
-Use an execution round when repeated or multi-stage delivery would otherwise be
-fragmented by per-item checks. Keep narrow, reversible work proportional; do not
-add round machinery when one edit and one relevant check already reach the real
-terminal.
-
-Before a round, freeze:
-
-- the authorized scope or denominator and input identity;
-- the intended terminal, stage sequence, and acceptance matrix;
-- the implementation and configuration identity used by the round;
-- the small set of risks that invalidate the round immediately.
-
-During the round, treat checkpoints as observations, not automatic repair gates.
-Record non-invalidating defects and continue all independent work to explicit
-terminal states. Fail fast only when continuing risks data loss or irrecoverable
-change, crosses authority or authorization, creates a material security issue,
-detects frozen-input drift, or makes downstream evidence untrustworthy. A
-fail-closed item, package, or branch does not stop unrelated work unless the
-failure is shared and invalidating.
-
-At the declared terminal:
-
-- **Evaluate:** Check the whole acceptance matrix once; record each stage and
-  item as succeeded, failed, skipped, blocked, or another explicit terminal.
-- **Record:** Preserve the actual terminal, evidence, and gaps in one defect
-  ledger; do not promote the round to completion.
-- **Cluster:** Group defects by root cause, owner, and blast radius into a
-  bounded repair set.
-- **Repair:** Use targeted checks for fast feedback; they prove the repair,
-  not the batch, phase, release, or user outcome.
-- **Restart:** After implementation, configuration, input, or acceptance
-  changes, start a fresh round to the same terminal. Resume only if frozen state
-  is unchanged.
-- **Gate:** Run broader checks before merge, release, closure, or acceptance,
-  at a cadence suited to blast radius and feedback cost.
-
-Keep checkpoint, repair-test, terminal-gate, and user-acceptance evidence
-distinct. Do not hard-code a universal check count. Increase observation
-frequency when data corruption, security, authority, or shared-contract risk
-rises; decrease it for repetitive, reversible work protected by cheap checks.
-A status claim must cite the terminal evidence threshold that permits it; update
-the claim and supporting evidence together or link them explicitly. Do not
-promote status merely because code, files, interfaces, fixtures, or targeted
-tests exist.
+Remain responsible for integrating the returned work into the parent outcome.
+Check the result against the relevant acceptance criteria and evidence before
+reporting completion. A completed subtask, passing local check, or specialist
+return does not by itself prove the whole user outcome. Return a concrete gap to
+the responsible route when repair is needed; use `Closure` for status claims
+and `Editing` for the scope and strength of the verification.
 
 ## Closure
 
