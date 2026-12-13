@@ -40,7 +40,7 @@
 
 | 技能 / 内容线 | 版本与正式入口 | 风格/背景 | 主干与后续来源 | 对应严格线 | 本机/分发状态 | 当前Git内容身份 |
 | --- | --- | --- | --- | --- | --- | --- |
-| product-docs / 本机产品主线 | [1.0.5](skills/product-docs/SKILL.md) | 能力信任型；用户指定GPT训练风格，具体模型未核 | 恢复e43c0cb吸收前历史；选择性精炼，保留工具无关流程简化 | project-docs | 已本机发布且一致；保留 | 本次日期发布内容，见发布记录 |
+| product-docs / 本机产品主线 | [1.0.8](skills/product-docs/SKILL.md) | 能力信任型；用户指定GPT训练风格，具体模型未核 | 恢复e43c0cb吸收前历史；选择性精炼，保留工具无关流程简化 | project-docs | 2026-12-13 发布到 `.agents/skills`，8文件 SHA256 与仓库一致；Git 改动尚未提交 | 六个语义ID的 MECE 章节；外部证据/治理锚点前置；恢复规则精简 |
 | architecture / 本机架构主线 | [1.1.1](skills/architecture/SKILL.md) | 能力信任型；同上 | 同一e43c0cb历史；1028只作镜子，非严格合同整体融合 | project-arch | 已本机发布且一致；保留 | 本次日期发布内容，见发布记录 |
 | code-quality / 本机代码主线 | [1.1.1](skills/code-quality/SKILL.md) | 能力信任型；同上 | 同一e43c0cb历史；少量质量闭环精炼 | project-dev | 已本机发布且一致；保留 | 本次日期发布内容，见发布记录 |
 | design-standards / 本机设计主线 | [1.1.1](skills/design-standards/SKILL.md) | 能力信任型；同上 | 同一e43c0cb历史；按适用范围验证实际输出 | project-design | 已本机发布且一致；保留 | 本次日期发布内容，见发布记录 |

@@ -25,14 +25,14 @@ requirements authority.
 
 ## Decide The Minimum Chain
 
-1. Capture the latest direct user goal and unresolved questions before reading
-   older history. Preserve product-specific wording in recovery evidence when
-   that role exists; place general execution obligations in the active plan.
-2. Identify whether the repository is public, private, or not yet decided.
-   Separate source locators, source bodies, case mappings, provenance,
-   derivatives, credentials, and authorized publication templates.
-3. Map existing files before creating roles. Add only the smallest chain that
-   can govern the requested outcome:
+- **Capture:** Preserve the latest direct user goal and unresolved questions
+  before reading older history. Keep product wording in recovery evidence and
+  general execution obligations in the active plan.
+- **Classify:** Identify whether the repository is public, private, or undecided.
+  Separate source locators/bodies, case mappings, provenance, derivatives,
+  credentials, and authorized publication templates.
+- **Map:** Inspect existing files before creating roles. Add only the smallest
+  authority chain that can govern the requested outcome:
 
 | Role | Add when | Keep out of it |
 | --- | --- | --- |
@@ -89,13 +89,13 @@ flag.
 
 Before claiming the scaffold is verified:
 
-1. Resolve internal links and validate the authority index.
-2. Verify that current-work and evidence navigation resolves where applicable.
-3. Check that a completed result is not replayed merely because writeback lags,
-   and that a clear local failure does not restart full recovery.
-4. Scan public repository candidates for private locators, credentials, raw
-   case material, and forbidden paths.
-5. Record real command/API readback separately from file existence.
+- **Links:** Resolve internal links and validate the authority index.
+- **Navigation:** Confirm current-work and evidence entry points resolve.
+- **Replay:** Confirm a completed result is not repeated because writeback lags;
+  a clear local failure does not restart full recovery.
+- **Privacy:** Scan public candidates for private locators, credentials, raw
+  case material, and forbidden paths.
+- **Readback:** Record command/API results separately from file existence.
 
 Run these checks in an isolated copy when possible. Keep the changes additive,
 reviewable, and reversible; never delete historical wording or private source

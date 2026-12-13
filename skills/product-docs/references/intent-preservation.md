@@ -16,25 +16,24 @@ material visibly separate.
 
 ## Questions
 
-1. Could the user recognize the current requirement as their own demand without
-   seeing the implementation discussion?
-2. Does it preserve concrete priorities, examples, corrections, and tensions
-   where they carry meaning?
-3. Did architecture, framework, process fashion, or task planning displace the
-   actual purpose?
-4. Is direct user intent distinguishable from external research, advisor/AI
-   suggestions, Agent interpretation, and adopted decisions?
-5. Were conflicts resolved by the latest explicit user instruction?
-6. Are genuinely open choices still open?
-7. Does the interpreted body describe current truth instead of accumulating
-   every historical debate?
-8. If raw excerpts are kept, are selected quotations exact and attributable?
-9. Was any deletion or curation of existing evidence authorized by the user,
-   and does unique decision evidence remain recoverable?
-10. Does the document fit the product's current lifecycle mode without turning
-    a delivery or closure problem into a new product definition?
-11. If current documents or terms were renamed, were historical filenames,
-    wording, mistakes, and terminology left intact inside exact quotations?
+- **Recognize:** Can the user recognize the current requirement as their own
+  demand without seeing the implementation discussion?
+- **Preserve:** Are concrete priorities, examples, corrections, and tensions
+  retained where they carry meaning?
+- **Protect:** Did architecture, framework, process fashion, or task planning
+  displace the actual purpose?
+- **Attribute:** Is direct intent distinguishable from external research,
+  advisor/AI suggestions, Agent interpretation, and adopted decisions?
+- **Resolve:** Were conflicts resolved by the latest explicit user instruction?
+- **Open:** Are genuinely open choices still open?
+- **Current:** Does the interpreted body describe current truth instead of
+  accumulating every historical debate?
+- **Quote:** Are retained raw excerpts exact and attributable?
+- **Authorize:** Was evidence deletion or curation authorized, with unique
+  decision evidence still recoverable?
+- **Fit:** Does the document fit the lifecycle mode without redefining a
+  delivery or closure problem as a product change?
+- **History:** Were historical names and wording preserved inside quotations?
 
 ## Failure Signals
 
